@@ -3,4 +3,4 @@
 程序执行完后必须打印输出 success。如果被通知服务器返回给我们的字符不是 success 这7个字符，云账户服务器会不断重发通知，直到超过24小时22分钟。 一般情况下，25小时以内完成8次通知（通知的间隔频率一般是：4m,10m,10m,1h,2h,6h,15h）
 
 ## 重试方案
-![image](https://user-images.githubusercontent.com/7414555/29152053-bd9349c4-7db7-11e7-971e-27f5474952d7.png)
+image::https://user-images.githubusercontent.com/7414555/29152053-bd9349c4-7db7-11e7-971e-27f5474952d7.png[image]
